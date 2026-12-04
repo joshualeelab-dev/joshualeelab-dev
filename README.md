@@ -10,11 +10,6 @@
   <sub>기술과 기획, 그 사이를 설계하고 연결합니다.</sub>
 </p>
 
-<p align="center">
-  9 years across engineering and product — 5 as a developer, 4 as a PM.<br>
-  <sub>개발 5년, PM 4년 — 9년간 개발과 기획을 함께 해왔습니다.</sub>
-</p>
-
 <br>
 
 <p align="center">

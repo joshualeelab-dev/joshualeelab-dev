@@ -12,29 +12,33 @@
 
 <br>
 
-A developer turned product manager. I verify technical feasibility before it reaches engineers, map the whole flow before anything is built, and design and build it myself when that is the faster path.
+Product manager with a backend engineering background. I work at the boundary between product requirements and system design — translating business needs into API contracts, data models and delivery plans, and validating them against the actual system before development begins.
 
-개발자 출신 PM입니다. 기술 타당성은 개발팀에 넘기기 전에 직접 검증하고, 개발 착수 전에 전체 흐름을 설계하며, 그게 더 빠르면 직접 설계하고 개발합니다.
+백엔드 개발 경력을 갖춘 PM입니다. 제품 요구사항과 시스템 설계의 경계에서 일하며, 비즈니스 요구를 API 명세·데이터 모델·개발 계획으로 구체화하고, 개발 착수 전에 실제 시스템을 기준으로 검증합니다.
 
 <br>
 
-## How I Work · 일하는 방식
+## Approach · 일하는 방식
 
-**Verify the technology, not just the spec**<br>
-I check APIs, data flows and DB structures first-hand, and push back on unrealistic requirements with technical evidence.<br>
-기획서만이 아니라 기술을 검증합니다. API·데이터 흐름·DB 구조를 직접 확인하고, 무리한 요구사항은 기술 근거로 조정합니다.
+**Requirements validated against the system**<br>
+Before a requirement reaches engineering, I check it against existing APIs, data flows and schema constraints. Requests that conflict with the system are renegotiated on technical grounds rather than passed downstream.<br>
+요구사항은 개발팀에 전달하기 전에 기존 API·데이터 흐름·스키마 제약과 대조해 검증합니다. 시스템과 충돌하는 요구는 그대로 넘기지 않고, 기술적 근거를 바탕으로 재조율합니다.
 
-**Design the whole flow up front**<br>
-Flowcharts are agreed with clients and engineers before development starts, so requirements don't flip after the build.<br>
-개발 전에 전체 흐름을 설계합니다. 플로우차트로 고객사와 개발팀의 합의를 먼저 받아, 개발 후 요구사항 번복을 막습니다.
+**Flow-first specification**<br>
+User flows and system flows are defined as flowcharts and signed off by both client and engineering before implementation. Scope is fixed early, which reduces rework from late requirement changes.<br>
+사용자 흐름과 시스템 흐름을 플로우차트로 정의하고, 구현 전에 고객사와 개발팀 양측의 합의를 받습니다. 범위를 초기에 확정해 후반부 요구사항 변경으로 인한 재작업을 줄입니다.
 
-**Start from the problem**<br>
-Every feature — even a single button — has to answer why it is needed.<br>
-기능이 아니라 문제 정의에서 시작합니다. 버튼 하나도 '왜 필요한가'부터 검증합니다.
+**Interface and data verification**<br>
+APIs are called directly and cross-checked against database values before frontend handoff. Data migrations are verified with predefined error cases and reconciliation checks.<br>
+API는 프론트엔드 인계 전에 직접 호출해 DB 값과 대조 검증합니다. 데이터 마이그레이션은 오류 케이스를 사전에 정의하고 정합성 대조로 검증합니다.
 
-**Build it when it's faster**<br>
-Where a part needs deep domain understanding, I design and code it myself.<br>
-더 빠르면 직접 만듭니다. 도메인 이해가 깊이 필요한 부분은 직접 설계하고 개발합니다.
+**Constraint-aware LLM integration**<br>
+For LLM-based features, the data path is designed around model limits — upstream data is pre-processed and cached, payloads are reduced to fit the context window, and token and API costs are kept under control.<br>
+LLM 기반 기능은 모델의 제약을 기준으로 데이터 경로를 설계합니다. 외부 데이터를 사전 가공·캐싱하고, 컨텍스트 윈도우에 맞게 입력을 줄이며, 토큰과 API 비용을 관리합니다.
+
+**Hands-on where domain depth matters**<br>
+When a component depends on complex domain logic, I take its design and implementation end to end rather than handing over a specification.<br>
+복잡한 도메인 로직이 필요한 구간은 명세만 넘기지 않고, 설계부터 구현까지 직접 맡아 끝까지 책임집니다.
 
 <br>
 

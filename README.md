@@ -18,27 +18,25 @@ Product manager with a backend engineering background. I work at the boundary be
 
 <br>
 
-## Approach · 일하는 방식
+## Principles · 원칙
 
-**Requirements validated against the system**<br>
-Before a requirement reaches engineering, I check it against existing APIs, data flows and schema constraints. Requests that conflict with the system are renegotiated on technical grounds rather than passed downstream.<br>
-요구사항은 개발팀에 전달하기 전에 기존 API·데이터 흐름·스키마 제약과 대조해 검증합니다. 시스템과 충돌하는 요구는 그대로 넘기지 않고, 기술적 근거를 바탕으로 재조율합니다.
+**01 &nbsp; No requirement reaches engineering unverified.**<br>
+검증되지 않은 요구사항은 개발팀에 넘기지 않는다.
 
-**Flow-first specification**<br>
-User flows and system flows are defined as flowcharts and signed off by both client and engineering before implementation. Scope is fixed early, which reduces rework from late requirement changes.<br>
-사용자 흐름과 시스템 흐름을 플로우차트로 정의하고, 구현 전에 고객사와 개발팀 양측의 합의를 받습니다. 범위를 초기에 확정해 후반부 요구사항 변경으로 인한 재작업을 줄입니다.
+**02 &nbsp; Push back with evidence, not opinion.**<br>
+반대는 의견이 아니라 기술적 근거로 한다.
 
-**Interface and data verification**<br>
-APIs are called directly and cross-checked against database values before frontend handoff. Data migrations are verified with predefined error cases and reconciliation checks.<br>
-API는 프론트엔드 인계 전에 직접 호출해 DB 값과 대조 검증합니다. 데이터 마이그레이션은 오류 케이스를 사전에 정의하고 정합성 대조로 검증합니다.
+**03 &nbsp; Flow before build.**<br>
+만들기 전에 사용자 흐름과 시스템 흐름부터 확정한다.
 
-**Constraint-aware LLM integration**<br>
-For LLM-based features, the data path is designed around model limits — upstream data is pre-processed and cached, payloads are reduced to fit the context window, and token and API costs are kept under control.<br>
-LLM 기반 기능은 모델의 제약을 기준으로 데이터 경로를 설계합니다. 외부 데이터를 사전 가공·캐싱하고, 컨텍스트 윈도우에 맞게 입력을 줄이며, 토큰과 API 비용을 관리합니다.
+**04 &nbsp; Verify interfaces against the data, not the documentation.**<br>
+인터페이스는 문서가 아니라 실제 데이터로 검증한다.
 
-**Hands-on where domain depth matters**<br>
-When a component depends on complex domain logic, I take its design and implementation end to end rather than handing over a specification.<br>
-복잡한 도메인 로직이 필요한 구간은 명세만 넘기지 않고, 설계부터 구현까지 직접 맡아 끝까지 책임집니다.
+**05 &nbsp; Design around constraints — context, cost, and speed.**<br>
+제약을 기준으로 설계한다 — 컨텍스트, 비용, 속도.
+
+**06 &nbsp; Own the hard parts end to end.**<br>
+어려운 구간은 설계부터 구현까지 직접 맡는다.
 
 <br>
 

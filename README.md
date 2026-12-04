@@ -20,35 +20,45 @@ Product manager with a backend engineering background. I work at the boundary be
 
 ## Principles · 원칙
 
-**01 &nbsp; A requirement isn't real until it survives the system.**<br>
-시스템 앞에서 검증되지 않은 요구사항은 요구사항이 아니다.
+**01 &nbsp; Start with the business case.**<br>
+Every engagement is tied to a measurable business outcome before scope is defined.<br>
+비즈니스 케이스에서 출발한다. 모든 과제는 측정 가능한 사업 성과와 연결한 뒤에 범위를 정한다.
 
-**02 &nbsp; Define the problem before the feature.**<br>
-기능보다 문제를 먼저 정의한다.
+**02 &nbsp; Define success before design.**<br>
+KPIs, baselines and targets are agreed at kickoff, not after launch.<br>
+성공 기준을 설계보다 먼저 정한다. KPI·기준값·목표는 출시 후가 아니라 착수 시점에 합의한다.
 
-**03 &nbsp; Agree on the flow before a single line of code.**<br>
-코드 한 줄 전에 흐름부터 합의한다.
+**03 &nbsp; Test the riskiest assumption first.**<br>
+We validate the hypothesis that could sink the project before committing budget to it.<br>
+가장 위험한 가정부터 검증한다. 프로젝트를 무너뜨릴 수 있는 가설은 예산을 투입하기 전에 확인한다.
 
-**04 &nbsp; Disagree with evidence. Decide with data.**<br>
-반대는 근거로, 결정은 데이터로 한다.
+**04 &nbsp; Technical due diligence before any estimate.**<br>
+Feasibility, integration points and data quality are assessed before a timeline or cost is quoted.<br>
+견적 전에 기술 실사를 한다. 일정과 비용을 제시하기 전에 실현 가능성·연동 지점·데이터 품질을 평가한다.
 
-**05 &nbsp; Trust the data, not the documentation.**<br>
-문서가 아니라 데이터를 믿는다.
+**05 &nbsp; Scope is managed through phase gates.**<br>
+Each phase has explicit entry and exit criteria, signed off by client and engineering.<br>
+범위는 단계별 게이트로 관리한다. 각 단계의 진입·완료 기준을 명시하고 고객사와 개발팀이 함께 승인한다.
 
-**06 &nbsp; Constraints are the design brief.**<br>
-제약이 곧 설계의 출발점이다.
+**06 &nbsp; Build, buy or integrate — decided on evidence.**<br>
+Each component is evaluated on cost, speed and control, never chosen by default.<br>
+직접 개발·도입·연동은 근거로 결정한다. 각 구성 요소를 비용·속도·통제권 기준으로 평가하며, 관행으로 정하지 않는다.
 
-**07 &nbsp; A migration succeeds only when nothing breaks.**<br>
-마이그레이션은 아무것도 깨지지 않았을 때 성공한 것이다.
+**07 &nbsp; Judge on total cost of ownership.**<br>
+Run cost, API and token spend, and maintenance are weighed alongside build cost.<br>
+총소유비용(TCO)으로 판단한다. 구축비뿐 아니라 운영비, API·토큰 비용, 유지보수 비용까지 함께 따진다.
 
-**08 &nbsp; Engineering time is the most expensive resource.**<br>
-개발자의 시간이 가장 비싼 자원이다.
+**08 &nbsp; Risks are logged, owned and mitigated from day one.**<br>
+A live risk register assigns an owner and a response to every material risk.<br>
+리스크는 첫날부터 기록하고, 책임자를 정하고, 대응한다. 모든 주요 리스크에 담당자와 대응안을 지정해 관리한다.
 
-**09 &nbsp; Own the hardest part, end to end.**<br>
-가장 어려운 구간은 끝까지 직접 책임진다.
+**09 &nbsp; Data migration with zero tolerance for loss.**<br>
+Error cases are defined in advance and every transfer is verified with reconciliation checks.<br>
+데이터 손실 없는 마이그레이션을 원칙으로 한다. 오류 케이스를 사전에 정의하고, 모든 이관은 정합성 대조로 검증한다.
 
-**10 &nbsp; If it isn't visible, it isn't managed.**<br>
-보이지 않는 일은 관리되지 않는다.
+**10 &nbsp; Leave the client stronger than we found them.**<br>
+Decision logs, documentation and knowledge transfer stay with the client after we leave.<br>
+떠난 뒤에도 고객이 스스로 운영할 수 있게 한다. 의사결정 기록·문서·노하우는 고객에게 남긴다.
 
 <br>
 

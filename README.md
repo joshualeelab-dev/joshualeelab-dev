@@ -20,23 +20,35 @@ Product manager with a backend engineering background. I work at the boundary be
 
 ## Principles · 원칙
 
-**01 &nbsp; No requirement reaches engineering unverified.**<br>
-검증되지 않은 요구사항은 개발팀에 넘기지 않는다.
+**01 &nbsp; A requirement isn't real until it survives the system.**<br>
+시스템 앞에서 검증되지 않은 요구사항은 요구사항이 아니다.
 
-**02 &nbsp; Push back with evidence, not opinion.**<br>
-반대는 의견이 아니라 기술적 근거로 한다.
+**02 &nbsp; Define the problem before the feature.**<br>
+기능보다 문제를 먼저 정의한다.
 
-**03 &nbsp; Flow before build.**<br>
-만들기 전에 사용자 흐름과 시스템 흐름부터 확정한다.
+**03 &nbsp; Agree on the flow before a single line of code.**<br>
+코드 한 줄 전에 흐름부터 합의한다.
 
-**04 &nbsp; Verify interfaces against the data, not the documentation.**<br>
-인터페이스는 문서가 아니라 실제 데이터로 검증한다.
+**04 &nbsp; Disagree with evidence. Decide with data.**<br>
+반대는 근거로, 결정은 데이터로 한다.
 
-**05 &nbsp; Design around constraints — context, cost, and speed.**<br>
-제약을 기준으로 설계한다 — 컨텍스트, 비용, 속도.
+**05 &nbsp; Trust the data, not the documentation.**<br>
+문서가 아니라 데이터를 믿는다.
 
-**06 &nbsp; Own the hard parts end to end.**<br>
-어려운 구간은 설계부터 구현까지 직접 맡는다.
+**06 &nbsp; Constraints are the design brief.**<br>
+제약이 곧 설계의 출발점이다.
+
+**07 &nbsp; A migration succeeds only when nothing breaks.**<br>
+마이그레이션은 아무것도 깨지지 않았을 때 성공한 것이다.
+
+**08 &nbsp; Engineering time is the most expensive resource.**<br>
+개발자의 시간이 가장 비싼 자원이다.
+
+**09 &nbsp; Own the hardest part, end to end.**<br>
+가장 어려운 구간은 끝까지 직접 책임진다.
+
+**10 &nbsp; If it isn't visible, it isn't managed.**<br>
+보이지 않는 일은 관리되지 않는다.
 
 <br>
 
